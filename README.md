@@ -16,7 +16,7 @@
 
 <br>
 
-## 👋 About
+## About
 
 BSc in Computer Science and Engineering from **BRAC University** (CGPA **3.72/4.00**, High Distinction, October 2026).
 I work on machine learning and NLP, with a focus on **bias and fairness in AI systems**, and I build full-stack applications.
@@ -24,53 +24,56 @@ I tutored BRAC University CSE students for two years, and I am looking for lectu
 
 <br>
 
-## 🔬 Research
+## Research
 
-| | |
-| --- | --- |
-| 🌍 **Cultural Misalignment in Large Language Models** | Undergraduate thesis, 2026. Does a user's name change the cultural content of LLM responses in English and Bangla? Five models, 40,950 responses. |
-| 🌫️ **Multi-Horizon Air Quality Forecasting in Bangladesh** | Co-author, unpublished manuscript. Multitask Temporal Fusion Transformer with conformal prediction, on data from Dhaka and Gazipur. |
-| ⚖️ **Attrition 3.0** | Independent project, 2025. An explainable and fair AI framework for proactive HR and employee retention. |
+**Cultural Misalignment in Large Language Models** (undergraduate thesis, 2026)<br>
+Does a user's name change the cultural content of LLM responses in English and Bangla? Five models, 40,950 responses.
+
+**Multi-Horizon Air Quality Forecasting in Bangladesh** (co-author, unpublished manuscript)<br>
+Multitask Temporal Fusion Transformer with conformal prediction, on data from Dhaka and Gazipur.
+
+**Attrition 3.0** (independent project, 2025)<br>
+An explainable and fair AI framework for proactive HR and employee retention.
 
 <sub>Research code is not public yet.</sub>
 
 <br>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/NiXon1x/DocuMedi">🏥 DocuMedi</a></h3>
+      <h3><a href="https://github.com/NiXon1x/DocuMedi">DocuMedi</a></h3>
       Smart health management web app with AI-driven health insights and personal health records.<br><br>
-      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MERN stack">
+      <sub>MongoDB, Express, React, Node.js</sub>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/NiXon1x/music-generation-unsupervised">🎹 Music Generation</a></h3>
+      <h3><a href="https://github.com/NiXon1x/music-generation-unsupervised">Music Generation</a></h3>
       Random and Markov chain baselines compared with an LSTM autoencoder, a VAE, and a GPT-style transformer on the MAESTRO piano dataset. Group project: I did preprocessing, the VAE, the transformer, and the report.<br><br>
-      <img src="https://skillicons.dev/icons?i=python,pytorch" alt="Python, PyTorch">
+      <sub>Python, PyTorch</sub>
     </td>
     <td width="33%" valign="top">
-      <h3><a href="https://github.com/NiXon1x/CSE370_group07_projectCineplex">🎬 Cineplex</a></h3>
+      <h3><a href="https://github.com/NiXon1x/CSE370_group07_projectCineplex">Cineplex</a></h3>
       Cinema ticket booking platform with seat selection and automated refunds. CSE370 group project.<br><br>
-      <img src="https://skillicons.dev/icons?i=php,js,mysql" alt="PHP, JavaScript, MySQL">
+      <sub>PHP, JavaScript, MySQL</sub>
     </td>
   </tr>
 </table>
 
 <br>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,php,react,nodejs,express,mongodb,mysql,pytorch,sklearn,pandas,numpy,git,github&perline=8" alt="Tech stack">
-
-</div>
+**Programming:** Python, Java, JavaScript, PHP<br>
+**Web:** MERN stack (MongoDB, Express, React, Node.js), SQL / MySQL<br>
+**Machine learning:** XGBoost, CatBoost, LightGBM, TabNet, SHAP, LIME, Fairlearn, Optuna<br>
+**Data:** pandas, NumPy, data analysis and visualization<br>
+**NLP:** multilingual text processing, LLM evaluation
 
 <br>
 
-## 💼 Experience
+## Experience
 
 - **Software Development Intern**, Zorg IT Group (Sep to Nov 2026)
 - **Data Scientist Intern**, PrimeFX Global Ltd (May to Aug 2026)
@@ -78,7 +81,7 @@ I tutored BRAC University CSE students for two years, and I am looking for lectu
 
 <br>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
